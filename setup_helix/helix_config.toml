@@ -1,4 +1,4 @@
-theme = "dark_plus"
+theme = "starlight" # dracula_at_night molokai 
 
 [editor]
 line-number = "relative"
@@ -13,17 +13,32 @@ end-of-line-diagnostics = "hint"
 [editor.soft-wrap]
 enable = true
 
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[keys.normal]
+j = ["move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down"]
+k = ["move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up"]
+
 [keys.normal."space"]
 o = "file_picker_in_current_buffer_directory"
 
+[keys.insert]
+"ø" = { "æ" = "normal_mode" }
+
+[keys.select]
+"ø" = { "æ" = "normal_mode" }
+
 [editor.statusline]
 left = ["mode", "spinner"]
-center = ["file-name"]
-right = ["diagnostics", "selections", "position", "position-percentage", "file-encoding", "file-line-ending", "file-type"]
+center = ["file-name", "file-modification-indicator", "read-only-indicator"]
+right = ["position", "position-percentage", "file-encoding", "total-line-numbers", "file-type"]
 separator = "│"
-mode.normal = "NOR"
-mode.insert = "INS"
-mode.select = "SEL"
+mode.normal = "NORMAL MODE"
+mode.insert = "INSERT MODE"
+mode.select = "SELECT MODE"
 
 [editor.lsp]
 display-inlay-hints = true
