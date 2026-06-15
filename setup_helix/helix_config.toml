@@ -21,6 +21,9 @@ select = "underline"
 [keys.normal]
 j = ["move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down"]
 k = ["move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up"]
+#":Q" = ":quit"
+y = {y = ["extend_line_below", "yank_main_selection_to_clipboard", "yank"]}
+d = {d = ["extend_line_below", "delete_selection"]}
 
 [keys.normal."space"]
 o = "file_picker_in_current_buffer_directory"
@@ -30,6 +33,7 @@ o = "file_picker_in_current_buffer_directory"
 
 [keys.select]
 "ø" = { "æ" = "normal_mode" }
+Q = ":quit"
 
 [editor.statusline]
 left = ["mode", "spinner"]
