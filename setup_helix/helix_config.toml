@@ -5,10 +5,15 @@ line-number = "relative"
 mouse = false
 cursorline = true
 cursorcolumn = true
+color-modes = true
 bufferline = "always"
 indent-guides.render = true
-rulers = [79, 120]
+rulers = [79]#, 120]
 end-of-line-diagnostics = "hint"
+
+[editor.inline-diagnostics]
+cursor-line = "error" # Show inline diagnostics when the cursor is on the line
+other-lines = "disable" # Don't expand diagnostics unless the cursor is on the line
 
 [editor.soft-wrap]
 enable = true
@@ -18,18 +23,39 @@ insert = "bar"
 normal = "block"
 select = "underline"
 
+[editor.gutters]
+layout = ["diff", "diagnostics", "line-numbers", "spacer"]
+
 [keys.normal]
 j = ["move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down", "move_line_down"]
 k = ["move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up", "move_line_up"]
 #":Q" = ":quit"
-y = {y = ["extend_line_below", "yank_main_selection_to_clipboard", "yank"]}
+y = {y = ["select_line_below", "yank_main_selection_to_clipboard", "yank"]}
+Y = ["yank_main_selection_to_clipboard", "yank"]
 d = {d = ["extend_line_below", "delete_selection"]}
+X = "select_line_above"
+x = "select_line_below"
+w = "move_prev_word_start"
+"A->" = "goto_previous_buffer"
+"A-<" = "goto_next_buffer"
+"A-w" = ":buffer-close"
+# C-y = [
+  # ':sh rm -f /tmp/unique-file',
+  # ':insert-output yazi "%{buffer_name}" --chooser-file=/tmp/unique-file',
+  # ':sh printf "\x1b[?1049h\x1b[?2004h" > /dev/tty',
+  # ':open %sh{cat /tmp/unique-file}',
+  # ':redraw',
+#]
+#v = { s = { p = "vsplit"}}
+#C-s = "vsplit"
 
 [keys.normal."space"]
 o = "file_picker_in_current_buffer_directory"
 
 [keys.insert]
 "ø" = { "æ" = "normal_mode" }
+x = "select_line_below"
+#w = "move_prev_word_start"
 
 [keys.select]
 "ø" = { "æ" = "normal_mode" }
@@ -38,7 +64,7 @@ Q = ":quit"
 [editor.statusline]
 left = ["mode", "spinner"]
 center = ["file-name", "file-modification-indicator", "read-only-indicator"]
-right = ["position", "position-percentage", "file-encoding", "total-line-numbers", "file-type"]
+right = ["version-control", "position", "position-percentage", "file-encoding", "total-line-numbers", "file-type"]
 separator = "│"
 mode.normal = "NORMAL MODE"
 mode.insert = "INSERT MODE"

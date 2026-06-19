@@ -14,6 +14,11 @@ name = "cpp"
 language-servers = [ "clangd", "codebook" ]
 
 [[language]]
+name = "fortran"
+file-types = ["F", { glob = "roms/*.h" }]
+language-servers = [ "codebook" ]
+
+[[language]]
 name = "python"
 language-servers = ["ty", "ruff", "jedi", "pylsp", "codebook", "hx-lsp" ]
 

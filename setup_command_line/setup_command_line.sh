@@ -64,6 +64,8 @@ alias ga="$HOME/my_scripts/git_add_commit_push.sh"
 
 alias ct="$HOME/my_scripts/tmux_and_ai_cli.sh"
 
+alias vim="hlx"
+
 EOF
 
 # set up tools I like and use
