@@ -24,7 +24,7 @@ language-servers = ["ty", "ruff", "jedi", "pylsp", "codebook", "hx-lsp" ]
 
 [[language]]
 name = "markdown"
-language-servers = [ "marksman", "markdown-oxide", "codebook", "hx-lsp" ]
+language-servers = [ "hx-lsp" ]
 
 [[language]]
 name = "bash" 
