@@ -105,6 +105,13 @@ echo "--- done setup_tmux ---"
 echo ""
 echo ""
 
+echo "--- start install kitty (kitten) ---"
+date
+sudo apt install -y kitty
+echo "--- done install kitty (kitten) ---"
+echo ""
+echo ""
+
 echo "--- start setup_rust ---"
 date
 source "$HOME/.bashrc"
