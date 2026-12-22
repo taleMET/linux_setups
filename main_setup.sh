@@ -140,6 +140,8 @@ npm install -g @anthropic-ai/claude-code
 history -s "claude --dangerously-skip-permissions"
 npm install -g @openai/codex
 history -s "codex --full-auto"
+npm install -g opencode-ai
+history -s "opencode"
 echo "--- done setup_nvm_npm ---"
 echo ""
 echo ""
