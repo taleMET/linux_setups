@@ -153,6 +153,16 @@ echo "--- done setup_nvm_npm ---"
 echo ""
 echo ""
 
+echo "--- start setup_opencode ---"
+date
+source "$HOME/.bashrc"
+cd ./setup_opencode
+bash setup_opencode.sh
+cd "$HOME/Desktop/Git/setups"
+echo "--- done setup_opencode ---"
+echo ""
+echo ""
+
 echo "--- start setup_bash ---"
 date
 source "$HOME/.bashrc"
